@@ -1,3 +1,3 @@
 Welcome to the rotten-apples-web-app wiki!
 
-[UML class diagram](https://lucid.app/publicSegments/view/386a0530-3b84-4028-9b2f-6acc51bc39bc/image.png) for this full-stack MERN web project
+[UML class diagram](https://lucid.app/publicSegments/view/fc64b1c6-c4f4-4ffd-be4c-0c09d21d92fd/image.png) for this full-stack MERN web project
